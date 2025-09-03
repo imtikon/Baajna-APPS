@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.v7.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    card_view:cardCornerRadius="0dp"
+    card_view:cardElevation="2dp"
+    card_view:cardUseCompatPadding="true">
+
+    <LinearLayout
+        android:id="@+id/lay_artist_home"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:background="#e8e8e8"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="@dimen/dp100"
+            android:layout_height="@dimen/dp100"
+            android:gravity="center">
+
+
+            <ImageView
+                android:id="@+id/img_new_albums"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="@dimen/dp2"
+                android:scaleType="centerInside"
+                android:src="@drawable/main_myplaylist" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lay_new_release_desc"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#fafafa"
+            android:gravity="center_vertical"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_new_release_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp10"
+                android:gravity=""
+                android:singleLine="true"
+                android:text="Mone Robe"
+                android:textColor="#303030"
+                android:textSize="@dimen/sp18" />
+
+
+        </LinearLayout>
+    </LinearLayout>
+
+
+</android.support.v7.widget.CardView>

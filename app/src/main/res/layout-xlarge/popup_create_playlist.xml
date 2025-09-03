@@ -1,0 +1,107 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/popup_element"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_centerInParent="true"
+    android:background="#ffffffff"
+    android:descendantFocusability="afterDescendants"
+    android:focusableInTouchMode="true"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp320"
+        android:background="@drawable/pop_up_background_color_dialog"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/header"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp100"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentStart="true"
+            android:background="@android:color/transparent"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtView"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/dp36"
+                android:gravity="center"
+                android:text="@string/add_new_playlist"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/dp24"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/list"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/header"
+            android:descendantFocusability="afterDescendants"
+            android:focusableInTouchMode="true"
+            android:orientation="vertical">
+
+            <EditText
+                android:id="@+id/edt_album"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp70"
+                android:layout_centerHorizontal="true"
+                android:layout_centerVertical="true"
+                android:layout_marginBottom="@dimen/dp20"
+                android:layout_marginLeft="@dimen/dp34"
+                android:layout_marginRight="@dimen/dp34"
+                android:background="@drawable/rounded_pop_up"
+                android:gravity="center"
+                android:hint="@string/playlist_name"
+                android:textColor="#616161"
+                android:textSize="@dimen/sp18" />
+
+            <LinearLayout
+                android:id="@+id/buttons"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp100"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentStart="true"
+                android:layout_below="@+id/list"
+                android:layout_marginLeft="@dimen/dp10"
+                android:layout_marginRight="@dimen/dp10"
+                android:orientation="horizontal"
+                android:weightSum="1">
+
+                <Button
+                    android:id="@+id/btn_close_popup"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/dp100"
+                    android:layout_alignParentBottom="true"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignTop="@+id/btn_save"
+                    android:layout_weight="0.5"
+                    android:background="@android:color/transparent"
+                    android:text="@string/btn_cancel"
+                    android:textAllCaps="false"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/sp18" />
+
+                <Button
+                    android:id="@+id/btn_save"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/dp100"
+                    android:layout_weight="0.5"
+                    android:background="@android:color/transparent"
+                    android:text="@string/create_playlist"
+                    android:textAllCaps="false"
+                    android:textColor="#ffffffff"
+                    android:textSize="@dimen/sp18" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+
+</RelativeLayout>

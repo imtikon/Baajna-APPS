@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/subscription_new"
+    android:orientation="vertical"
+    android:gravity="bottom">
+
+
+    <Button
+        android:id="@+id/btn_trialBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:onClick="trialButton"
+        android:text="@string/trial"
+        android:textColor="#fff"
+        android:textSize="@dimen/sp24"
+        android:textStyle="normal"
+        android:gravity="center"
+        android:background="@android:color/black"
+
+
+        />
+
+
+</LinearLayout>

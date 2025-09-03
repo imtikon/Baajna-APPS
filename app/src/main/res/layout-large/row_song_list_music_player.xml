@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp70"
+
+    android:orientation="horizontal"
+
+    android:paddingTop="@dimen/size_3dp"
+    android:paddingBottom="@dimen/size_3dp">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight=".2"
+        android:gravity="center_horizontal"
+        android:padding="@dimen/dp2">
+
+        <ImageView
+            android:id="@+id/img_song_album_cover"
+            android:layout_width="@dimen/dp60"
+            android:layout_height="@dimen/dp60"
+            android:src="@drawable/main_myplaylist" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        >
+
+        <TextView
+            android:id="@+id/tv_song_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp10"
+            android:gravity="center_vertical"
+            android:text="Rod Boleche Hobe"
+            android:textColor="#fff"
+            android:textSize="@dimen/sp16"
+           />
+
+        <TextView
+            android:id="@+id/tv_song_album"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp10"
+            android:gravity="center_vertical"
+            android:text="Artist Name"
+            android:textColor="#fff"
+            android:textSize="@dimen/sp10"
+           />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:layout_weight=".3"
+        android:gravity="center"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/img_song_download_icon"
+            android:layout_width="@dimen/dp26"
+            android:layout_height="@dimen/dp26"
+            android:layout_margin="@dimen/dp5"
+            android:src="@drawable/download_512" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/lay_song_details_option"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:layout_weight=".2"
+        android:gravity="center">
+        <LinearLayout
+            android:layout_width="@dimen/dp40"
+            android:layout_height="@dimen/dp40">
+            <ImageView
+                android:id="@+id/img_song_detail_view_icon"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="@dimen/dp10"
+                android:src="@drawable/ico_delete" />
+
+        </LinearLayout>
+
+
+
+    </LinearLayout>
+
+
+
+</LinearLayout>

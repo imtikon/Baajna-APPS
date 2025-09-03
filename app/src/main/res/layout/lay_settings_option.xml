@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    android:background="@android:color/white"
+    tools:context="baajna.scroll.owner.mobioapp.activity.MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/lay_credits"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/btn_press_gradient_color"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="@dimen/dp32"
+                android:layout_gravity="center"
+                android:layout_weight=".1"
+                android:background="@drawable/credits" />
+
+            <TextView
+                android:id="@+id/tv_credits"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp20"
+                android:layout_marginLeft="@dimen/dp10"
+                android:layout_marginTop="20dp"
+                android:layout_weight="1"
+                android:text="@string/txt_credits"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lay_contact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/btn_press_gradient_color">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="@dimen/dp28"
+                android:layout_gravity="center"
+                android:layout_weight=".1"
+                android:background="@drawable/contact_us" />
+
+            <TextView
+                android:id="@+id/tv_contact"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp20"
+                android:layout_marginLeft="@dimen/dp10"
+                android:layout_marginTop="20dp"
+                android:layout_weight="1"
+                android:text="@string/txt_contact"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/lay_help"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="gone">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="@dimen/dp32"
+                android:layout_gravity="center"
+                android:layout_weight=".1"
+                android:background="@drawable/help" />
+
+            <TextView
+                android:id="@+id/tv_help"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp20"
+                android:layout_marginLeft="@dimen/dp10"
+                android:layout_marginTop="20dp"
+                android:layout_weight="1"
+                android:text="@string/txt_help"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lay_rate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/btn_press_gradient_color"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="@dimen/dp32"
+                android:layout_gravity="center"
+                android:layout_weight=".1"
+                android:background="@drawable/rate" />
+
+            <TextView
+                android:id="@+id/tv_rate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp20"
+                android:layout_marginLeft="@dimen/dp10"
+                android:layout_marginTop="20dp"
+                android:layout_weight="1"
+                android:text="@string/txt_rate"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lay_terms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="gone">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="@dimen/dp32"
+                android:layout_gravity="center"
+                android:layout_weight=".1"
+                android:background="@drawable/terms" />
+
+            <TextView
+                android:id="@+id/tv_terms"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp20"
+                android:layout_marginLeft="@dimen/dp10"
+                android:layout_marginTop="20dp"
+                android:layout_weight="1"
+                android:text="@string/txt_terms"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lay_change_language"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/btn_press_gradient_color"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="@dimen/dp32"
+                android:layout_gravity="center"
+                android:layout_weight=".1"
+                android:background="@drawable/language" />
+
+            <TextView
+                android:id="@+id/tv_change_language"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp20"
+                android:layout_marginLeft="@dimen/dp10"
+                android:layout_marginTop="20dp"
+                android:layout_weight="1"
+                android:text="@string/txt_language_settings"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/dp20">
+
+            <View
+                android:layout_width="@dimen/dp30"
+                android:layout_height="wrap_content" />
+
+            <Button
+                android:id="@+id/btnBangla"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/action_bar_color"
+                android:text="বাংলা" />
+
+            <Button
+                android:id="@+id/btnEnglish"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp5"
+                android:background="@drawable/action_bar_color"
+                android:text="English" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

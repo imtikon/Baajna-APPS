@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">বাজনা</string>
+
+    <!--<<lay_account.xml>>-->
+
+
+    <!--<<lay_account_login.xml>>-->
+    <string name="log_in">লগ ইন</string>
+    <string name="sign_up">গ্রাহক নন ?  এখনই <u> নিবন্ধন করুন </u> </string>
+
+    <!--<<lay_account_registration.xml>>-->
+    <string name="register">নিবন্ধন করুন</string>
+    <string name="login">পূর্বেই নিবন্ধিত! <u> প্রবেশ করুন </u>.</string>
+
+    <!--<<lay_settings_option.xml>>-->
+    <string name="txt_language_settings"> <u>  ভাষা পরিবর্তন</u> </string>
+
+    <!--<<lay_account.xml>>-->
+    <string name="btnLogin">লগইন</string>
+
+    <!--<<fraghomepage>>-->
+
+    <string name="txt_top_artists">শিল্পী </string>
+    <string name="txt_top_albums">শীর্ষ স্থানীয় অ্যালবাম</string>
+    <string name="txt_new_releases">নতুন প্রকাশিত অ্যালবাম</string>
+    <string name="txt_moods_genres">মেজাজ ও ধরন</string>
+    <string name="btn_All_Artists">সকল শিল্পী</string>
+    <string name="btn_See_All">সব দেখুন</string>
+
+
+    <!--<<drawer>>-->
+    <string name="drawer_home">হোম</string>
+    <string name="drawer_my_playlist">আমার প্লেলিস্ট</string>
+    <string name="drawer_artists">শিল্পী</string>
+    <string name="drawer_albums">অ্যালবাম</string>
+    <string name="drawer_new_release">নতুন প্রকাশিত</string>
+    <string name="drawer_my_downloads">আমার ডাউনলোড</string>
+    <string name="drawer_search">অনুসন্ধান</string>
+    <string name="drawer_settings">সেটিংস</string>
+
+
+
+
+    <!--<<fragartistview>>-->
+
+    <string name="artist_all">সব শিল্পীদের দেখুন</string>
+    <string name="txt_artist_trend">উঠতি শিল্পী</string>
+    <string name="txt_artist_top">শীর্ষ শিল্পী</string>
+
+
+    <!--<<fragartistsingleview>>-->
+
+    <string name="artist_top_songs">শীর্ষ গান</string>
+    <string name="artist_top_albums">শীর্ষ অ্যালবাম</string>
+    <string name="artist_all_albums">সকল অ্যালবাম</string>
+    <string name="artist_all_songs">সকল গান</string>
+
+    <!--<<fragalbum>>-->
+    <string name="add_music_player">মিউজিক প্লেয়ারে যোগ হয়েছে</string>
+    <string name="added_to_queue">গানগুলো লাইনে যোগ হয়েছে</string>
+    <string name="added_to_playlist">গানগুলো প্লেলিস্টে যোগ হয়েছে</string>
+    <string name="create_new_playlist">+নতুন প্লেলিস্ট</string>
+    <string name="your_playlist">আপনার প্লেলিস্ট</string>
+    <string name="add_to_playlist">প্লেলিস্টে যোগ করুন</string>
+    <string name="add_new_playlist">নতুন প্লেলিস্ট যোগ করুন</string>
+    <string name="playlist_name">প্লেলিস্ট নাম</string>
+    <string name="btn_cancel">বাতিল</string>
+    <string name="create_playlist">প্লেলিস্ট তৈরি করুন</string>
+    <string name="play_all">সব প্লে করুন</string>
+    <string name="add_to_queue">লাইনে যোগ করুন</string>
+    <string name="add_to_playlist_pop">প্লেলিস্টে যোগ করুন</string>
+    <string name="download">ডাউনলোড</string>
+
+    <!--<<slidingpanel>>-->
+    <string name="songbar_songtitle">সম্প্রতি কোন গান বাজছে না</string>
+    <string name="artist_name">আর্টিস্টের নাম</string>
+    <string name="btn_save">সেভ</string>
+    <string name="btn_cancel_song">বাতিল</string>
+    <string name="song_added_to_queue">গান লাইনে যোগ হয়েছে</string>
+    <string name="title_Home">হোম</string>
+    <string name="txt_view_all">সবগুলো দেখুন</string>
+    <string name="all_artists">সব শিল্পী</string>
+    <string name="txt_contact">যোগাযোগ করুন</string>
+    <string name="txt_credits"> ক্রেডিট </string>
+    <string name="txt_rate">রেট করুন</string>
+    <string name="txt_terms">শর্তাবলী</string>
+    <string name="txt_help">হেল্প</string>
+    <string name="trial">৩০ দিনের ট্রায়াল</string>
+    <string name="subscribe">সাবস্ক্রাইব করুন</string>
+    <string name="drawer_login">লগইন</string>
+    <string name="drawer_logout">লগআউট</string>
+    <string name="txt_trending">নতুন এবং উঠতি</string>
+
+    <string name="sub_genres">সাব জেনার</string>
+    <string name="all_sub_genres">সকল সাব জেনার</string>
+
+    <string name="play_button">প্লে</string>
+    <string name="queue_button">লাইন</string>
+    <string name="play_all_button"> সব প্লে করুন</string>
+
+    <string name="txt_version">ভার্সন </string>
+    <string name="txt_release_date">রিলিজ ডেট </string>
+
+    <string name="app_version">১.৪.২</string>
+    <string name="app_release_date">০৭ সেপ্টেম্বর, ২০১৭</string>
+</resources>

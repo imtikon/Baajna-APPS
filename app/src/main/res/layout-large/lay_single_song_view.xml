@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/single_song_background_color"
+    android:orientation="vertical">
+
+    <baajna.scroll.owner.mobioapp.utils.ScrollViewHelper
+        android:id="@+id/scrollViewHelper"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:id="@+id/lay_single_song_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp450"
+
+                android:orientation="vertical">
+
+                <FrameLayout
+                    android:layout_width="@dimen/dp300"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center">
+
+
+                    <ImageView
+                        android:id="@+id/img_single_song_cover"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp300"
+                        android:layout_marginTop="@dimen/dp10"
+                        android:adjustViewBounds="true"
+                        android:scaleType="fitXY" />
+
+                    <ImageView
+                        android:id="@+id/img_single_song_cover_gradient"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp300"
+                        android:layout_marginTop="@dimen/dp10"
+                        android:adjustViewBounds="true"
+                        android:background="@drawable/black_shadow"
+                        android:scaleType="fitXY" />
+
+
+                    <ImageView
+                        android:id="@+id/img_single_song_play"
+                        android:layout_width="@dimen/dp120"
+                        android:layout_height="@dimen/dp120"
+                        android:layout_gravity="center"
+                        android:src="@drawable/img_btn_play">
+
+                    </ImageView>
+
+                </FrameLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="@dimen/dp5"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tv_single_song_album"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/dp15"
+                        android:layout_marginTop="@dimen/dp10"
+                        android:layout_marginBottom="@dimen/dp5"
+                        android:gravity="left"
+                        android:text="Protidhwoni"
+                        android:textColor="#cccccc"
+                        android:textSize="@dimen/sp24" />
+
+                    <TextView
+                        android:id="@+id/tv_single_song_artist"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/dp5"
+                        android:layout_marginLeft="@dimen/dp15"
+                        android:gravity="left"
+                        android:text="Arnob"
+                        android:textColor="#d0d0d0"
+                        android:textSize="@dimen/sp18" />
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/lay_single_song_options"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="@dimen/dp10"
+                android:layout_marginLeft="@dimen/dp10"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/lay_single_song_add_to_queue"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="@dimen/dp5"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/img_icon_add_to_queue"
+                        android:layout_width="@dimen/dp25"
+                        android:layout_height="@dimen/dp25"
+                        android:background="@drawable/add_to_playlist" />
+
+                    <TextView
+                        android:id="@+id/tv_add_to_queue"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/dp5"
+                        android:textSize="@dimen/sp18"
+                        android:text="@string/add_to_queue"
+                        android:textColor="#D0D0D0" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/lay_single_song_add_to_playlist"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="@dimen/dp5"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/img_icon_add_to_playlist"
+                        android:layout_width="@dimen/dp25"
+                        android:layout_height="@dimen/dp25"
+                        android:background="@drawable/queue_icon" />
+
+                    <TextView
+                        android:id="@+id/tv_add_to_playlist"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/dp5"
+                        android:textSize="@dimen/sp18"
+                        android:text="@string/add_to_playlist"
+                        android:textColor="#D0D0D0" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/lay_single_song_download"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="@dimen/dp5"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/img_single_song_download"
+                        android:layout_width="@dimen/dp25"
+                        android:layout_height="@dimen/dp25"
+                        android:background="@drawable/download_512_active" />
+
+                    <TextView
+                        android:id="@+id/tv_single_song_download"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/dp5"
+                        android:textSize="@dimen/sp18"
+                        android:text="@string/download"
+                        android:textColor="#D0D0D0" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/dp10"
+
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_test_description"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textColor="#fff"
+                    android:textSize="@dimen/sp16"/>
+
+
+            </LinearLayout>
+
+
+
+
+        </LinearLayout>
+
+
+    </baajna.scroll.owner.mobioapp.utils.ScrollViewHelper>
+
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/app_bar" />
+
+</FrameLayout>

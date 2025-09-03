@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="55dip"
+    android:padding="@dimen/dp5"
+    android:orientation="horizontal"
+    android:background="@drawable/single_song_background_color">
+
+    <Button
+        android:id="@+id/tv_play_song"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_marginLeft="@dimen/dp10"
+        android:layout_marginRight="@dimen/dp15"
+        android:background="@drawable/btn_press_gradient_expandable"
+        android:textSize="@dimen/sp13"
+        android:textColor="#FFF"
+        android:drawableLeft="@drawable/ic_action_play"
+        android:gravity="center"
+        android:text="@string/play_button"
+        android:paddingTop="@dimen/dp5"
+        android:paddingBottom="@dimen/dp5"
+        android:paddingLeft="@dimen/size_20dp"
+        android:drawablePadding="@dimen/dp5001"
+        />
+
+    <Button
+        android:id="@+id/tv_queue_song"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_marginRight="@dimen/dp10"
+        android:background="@drawable/btn_press_gradient_expandable"
+        android:textSize="@dimen/sp13"
+        android:textColor="#FFF"
+        android:paddingTop="@dimen/dp5"
+        android:paddingBottom="@dimen/dp5"
+        android:paddingLeft="@dimen/size_20dp"
+        android:drawablePadding="@dimen/dp5001"
+        android:drawableLeft="@drawable/queue_icon"
+        android:text="@string/queue_button"
+         />
+
+    <Button
+        android:id="@+id/tv_like_song"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/btn_press_gradient_expandable"
+        android:textSize="@dimen/sp13"
+        android:textColor="#FFF"
+        android:paddingTop="@dimen/dp5"
+        android:paddingBottom="@dimen/dp5"
+        android:paddingLeft="@dimen/dp50"
+        android:drawablePadding="@dimen/dp6001"
+        android:drawableLeft="@drawable/like_button"
+        android:text="Like"
+        android:visibility="gone"
+
+        />
+
+</LinearLayout>

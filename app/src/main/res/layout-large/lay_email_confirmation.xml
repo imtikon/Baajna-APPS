@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/register_background_color"
+    android:orientation="vertical" >
+
+
+    <baajna.scroll.owner.mobioapp.utils.ScrollViewHelper
+        android:id="@+id/scrollViewHelper"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:id="@+id/lay_single_song_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/dp20">
+
+            <ImageView
+                android:layout_width="@dimen/dp240"
+                android:layout_height="@dimen/dp120"
+                android:layout_marginTop="@dimen/dp100"
+                android:layout_marginBottom="@dimen/dp45"
+                android:layout_gravity="center"
+                android:background="@drawable/baajna"/>
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp25"
+                android:layout_marginLeft="@dimen/dp5"
+                android:layout_marginRight="@dimen/dp5"
+                android:padding="@dimen/dp10"
+                android:maxLines="2"
+                android:text="Baajna Send e Message in your mail, Please chech anf Verify Successfully "
+                android:textColor="@color/white"
+                android:background="@android:color/transparent"
+                android:gravity="center"/>
+
+
+            <TextView
+                android:id="@+id/edittext_password"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp25"
+                android:layout_marginLeft="@dimen/dp5"
+                android:layout_marginRight="@dimen/dp5"
+                android:padding="@dimen/dp10"
+                android:maxLines="1"
+                android:text="Email Activated"
+                android:textColor="@color/white"
+                android:background="@android:color/transparent"
+                android:gravity="center"
+                />
+
+
+            <TextView
+                android:id="@+id/edittext_confirm_password"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp20"
+                android:layout_marginLeft="@dimen/dp5"
+                android:layout_marginRight="@dimen/dp5"
+                android:inputType="textPassword"
+                android:hint="Confirm password"
+                android:padding="@dimen/dp10"
+                android:textColorHint="#CCC"
+                android:maxLines="1"
+                android:text="Or"
+                android:textColor="@color/white"
+                android:background="@android:color/transparent"
+                android:gravity="center"/>
+
+
+
+
+            <!-- Login Button -->
+
+            <Button
+                android:id="@+id/btn_signup"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp10"
+                android:layout_marginLeft="@dimen/dp5"
+                android:layout_marginRight="@dimen/dp5"
+                android:text="Resend Email"
+                android:textAllCaps="false"
+                android:textColor="#363636"
+                android:background="@drawable/rounded_login_modified"
+                android:textStyle="bold"
+                android:textSize="@dimen/sp16"
+                />
+
+            <!-- Link to Login Screen -->
+
+            <!--<Button-->
+                <!--android:id="@+id/btn_existLogin"-->
+                <!--android:layout_width="fill_parent"-->
+                <!--android:layout_height="wrap_content"-->
+                <!--android:layout_marginTop="@dimen/dp5"-->
+                <!--android:background="@android:color/transparent"-->
+                <!--android:text="@string/login"-->
+                <!--android:onClick="loginAccount"-->
+                <!--android:textAllCaps="false"-->
+                <!--android:textColor="#ffffff"-->
+                <!--android:textSize="@dimen/sp16" />-->
+
+        </LinearLayout>
+    </LinearLayout>
+    </baajna.scroll.owner.mobioapp.utils.ScrollViewHelper>
+
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/app_bar" />
+
+</FrameLayout>

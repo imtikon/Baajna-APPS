@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+    tools:showIn="@layout/search_universal"
+    android:background="@color/white">
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp60"
+        android:gravity="center"
+        android:text="SEARCH BY ALBUMS, SONGS, ARTISTS OR GENRES"
+        android:background="#f6f6f6"
+        android:textSize="@dimen/sp10"
+        android:textColor="#808080"
+        android:clickable="false"/>
+
+    <ExpandableListView
+        android:id="@+id/expandableList"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#ffffff"
+        android:layout_alignParentLeft="true"
+        android:groupIndicator="@null"
+        />
+
+
+</RelativeLayout>
